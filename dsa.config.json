@@ -1,9 +1,10 @@
 {
+  "projectId": "b096ff05-a8ab-4323-97ab-0bc9e127a3cf",
+  "projectToken": "c63fc0c2-9b20-4c73-86f0-a5bc1f37f5a1b4b451b8395e4234b45533336022b3ec",
   "moduleId": "queue",
   "language": "Python",
-  "testCommand": "python tests/run.py",
+  "apiUrl": "https://mwlhxwbkuumjxpnvldli.supabase.co/functions/v1",
+  "testCommand": "python3 tests/run.py",
   "reportFile": ".dsa-report.json",
-  "projectId": "TBD",
-  "projectToken": "TBD"
+  "currentChallengeIndex": 0
 }
-
